@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+    margin: 0;
+    padding: 0;
+}
+header{
+    background:linear-gradient(to right, #d8d8e0, #5b26e0);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    box-shadow: 0 2px 15px wheat;
+    z-index: 1000;
+    border-bottom-left-radius: 80px;
+    height: 100px;
+    align-items: center;  
+}
+.header{
+    padding: 1rem ;
+    margin: 0;
+    flex-direction: row;
+}
+.logo{
+    background-color:transparent;
+    margin-left: 20px;
+    font-size: large;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo-text {
+  position: relative;
+  top: -5px;   
+  font-size: bold;
+  text-align: left;
+  display: flex;
+  justify-content: center;
+  line-height: 1.1;
+  flex-direction: column;
+}
+.logo-text h1 {
+  margin: 0;
+  font-size: 28px;        
+  font-weight: 900;    
+  font-family: 'Georgia', 'Times New Roman', serif;
+  color: #2c1b73;          
+  line-height: 1;         
+  transform: translateY(-4px); 
+  transform: translateY(6px);
+}
+
+.logo-text p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+  color: #3e3e3e;        
+  line-height: 1.2;
+  letter-spacing: 0.5px;
+  transform: translateY(-2px);
+
+}
+nav ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 60px;
+    margin: 0;
+    padding: 0;
+    margin-right: 50px;
+}
+nav ul a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: 18px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* .sign-up{
+    border: none;
+    background: #684AB5;
+    padding: 5px 17px;
+    border-radius: 20px;
+    transition: .3s;
+}
+.sign-up:hover{
+    cursor: pointer;
+    /* transform: scale(1.09); */
+
+
+.nav-buttons li{
+    padding: 5px 17px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s ease;
+}
+.nav-buttons li:hover{
+    color: white;
+    background: linear-gradient(45deg, #7739cf);
+    box-shadow: 0 9px 20px rgb(102,126,234);
+    transition: 0.4s;
+}
+.active{
+    color: black;
+    /* background: linear-gradient(grey,black); */
+    box-shadow: 0 9px 20px rgb(102,126,234);
+    background-color: #7739cf;
+    transition: 0.4s;
+}   
+.main{
+    padding-top: 120px;
+    background-image: url(Gemini_Generated_Image_djds7idjds7idjds\ copy2.png);
+    background-size: cover;
+    align-items: center;
+    z-index: 1000;
+    height: 500px;
+    font-weight: bold;
+    font-size: 30px;
+    align-items: flex-end;
+    justify-content: center;
+    text-align: left;
+    padding-right: 80px;
+}
+.text{
+    padding-left: 100px;
+    padding-top: 150px;
+}
+.text p{
+    font-size: medium;
+}
+.text k{
+    font-size: 25px;
+}
+.text r{
+    font-size: 23px;
+}
+.text h3{
+    text-shadow: 0 2px 3px;
+}
+.background{
+    background: linear-gradient(to right, rgba(216,216,224,0.8), rgba(91,38,224,0.8)),url(Gemini_Generated_Image_djds7idjds7idjds.png) no-repeat center center;
+    background-size: cover;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    height: 100px;
+    align-items: center;
+}
+.back{
+    background-size: cover;
+    margin-top: 100px;
+    height: 500px;
+    width: 100%;
+    /* filter: blur(5px); */
+    background: linear-gradient(rgba(52, 51, 51, 0.4),
+                                rgba(52,51,51,0.4)),
+                                url(https://i.pinimg.com/1200x/2b/6c/8c/2b6c8ca7d76b71abeb0f10a83e5c4992.jpg) no-repeat center center;
+}
+.outer-grid{
+    height: 1550px;
+    background-color: #d3d3d3;
+    border-radius: 60px;
+}
+.outer-grid h2{
+    text-align: center;
+    color: #d8d8e0;
+    font-weight: bold;
+    font-size:29px;
+}
+.inner-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 70%;
+    margin-left: 15%;
+    gap: 80px;
+    height: 100px;
+}
+.grid{
+    background-color: white;
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 6px 12px black;
+}
+.grid:hover{
+    box-shadow: 0 4px 10px indigo;
+    transition: 0.4s;
+    transform: scale(0.9);
+}
+.grid img{
+    display: cover;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <section class="background">
+          <div class="header">
+            <nav >
+            <div class="logo"><img src="progect_logo-removebg-preview.png" height="75">
+            <div class="logo-text"><h1>Home4 Paws</h1> <br>
+                <p>Pet Adoption Center</p>
+            </div>
+            </div>
+                <ul class="nav-buttons">
+                    <li ><a href="smallproject.html"><img src="Home_icon_blue-1-removebg-preview.png" alt="Home" height="15">Home</a></li>
+                    <li class="active"><a href="PetGallery.html">Pet Gallery</a></li>
+                    <li ><a href="buypets.html">Sign-up</a></li>
+                </ul>
+            </nav>
+          </div>
+        </div>
+        </section>
+    </header>
+    <main>
+        <div class="back">
+        </div>
+        <br>
+        <section class="outer-grid">
+            <h2>Rescued Pets</h2>
+            <div class="inner-grid">
+                <div class="grid">
+                    <img src="https://petsnpals.org/wp-content/uploads/2024/04/Crate.jpg" alt="" height="300px">
+                </div>
+                <div class="grid">
+                    <img src="https://images.pexels.com/photos/20176157/pexels-photo-20176157.jpeg?cs=srgb&dl=pexels-636238602-20176157.jpg&fm=jpg" alt="" height="300px">
+                </div>
+                <div class="grid">
+                    <img src="https://th.bing.com/th/id/OIP.YLf3Ed30UM5piAloeBF2IgHaE8?w=264&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="" height="300px">
+                </div>
+                <div class="grid">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSdAXlrBb5ZheM8wLXVfVsQ_RcgeZsdDf36g&s" alt="" height="300px">
+                </div>
+                <div class="grid">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOGrhxYsj68rMcf8r3K7xonBg0Eys8IQoKtA&s" alt="" height="300px">
+                </div>
+                <div class="grid">
+                    <img src="https://th.bing.com/th?id=OIF.zyUK4%2bp1w7DLt49xvQUDFg&w=326&h=183&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="" height="300px">
+                </div>
+                <div class="grid">
+                    <img src="https://www.reuters.com/resizer/v2/GIV6DAQVSVOQTIPSBMUU67HT4I.jpg?auth=437906ab6da2a6f6685f4135c4e50f5eb0c42f266e2d594ed1fd389ec778a700&width=1080&quality=80" alt="" height="300px">
+                </div>
+                <div class="grid">
+                    <img src="https://th-i.thgim.com/public/news/cities/chennai/h6r84n/article69796819.ece/alternates/FREE_1200/ECR%20cats.jpeg" alt="" height="300px">
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
